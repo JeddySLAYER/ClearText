@@ -1,8 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { useContext, useEffect } from "react";
-import Card from '../components/Card.jsx'
 
-function Home() {
+function Response() {
   const navigate = useNavigate();
   const { gameOver, currentCards, handleClick } = useContext(GameContext);
 
@@ -30,4 +29,4 @@ function Home() {
   )
 }
 
-export default Home
+export default Response
